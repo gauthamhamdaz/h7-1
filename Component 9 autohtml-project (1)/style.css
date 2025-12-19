@@ -1,0 +1,502 @@
+.component-9,
+.component-9 * {
+  box-sizing: border-box;
+}
+.component-9 {
+  flex-shrink: 0;
+  height: 1249px;
+  position: relative;
+}
+.hero {
+  position: absolute;
+  inset: 0;
+}
+.group-11 {
+  width: 1260px;
+  height: 1145px;
+  position: static;
+}
+.frame-20 {
+  background: #f9fbfe;
+  border-radius: 64px;
+  border-width: 12px;
+  border-style: solid;
+  border-image: transparent;
+  border-image-slice: 1;
+  padding: 60px 50px 60px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 805px;
+  position: absolute;
+  left: 785px;
+  top: 468px;
+}
+.frame-78 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame {
+  flex-shrink: 0;
+  width: 28px;
+  height: 17px;
+  position: relative;
+  overflow: hidden;
+}
+.group-14 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: visible;
+  aspect-ratio: 28/17;
+}
+.book-a-demo {
+  color: #534664;
+  text-align: center;
+  font-family: "Poppins-SemiBold", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+  position: relative;
+}
+.frame-31 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-18 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.student-name {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.frame-107 {
+  background: #ffffff;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(83, 70, 100, 0.12);
+  border-width: 1px;
+  padding: 0px 16px 0px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 48px;
+  position: relative;
+}
+.frame-202 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.parent-name {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.frame-108 {
+  background: #ffffff;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(83, 70, 100, 0.12);
+  border-width: 1px;
+  padding: 0px 16px 0px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 48px;
+  position: relative;
+}
+.frame-44 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-21 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.grade {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.component-11 {
+  background: #fcfaff;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(83, 70, 100, 0.12);
+  border-width: 1px;
+  padding: 0px 16px 0px 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 448px;
+  height: 56px;
+  position: relative;
+}
+.grade2 {
+  color: rgba(83, 70, 100, 0.66);
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  position: relative;
+}
+.vector {
+  flex-shrink: 0;
+  width: 14px;
+  height: 8px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 14/8;
+}
+.frame-22 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.syllabus {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.component-12 {
+  background: #fcfaff;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(83, 70, 100, 0.12);
+  border-width: 1px;
+  padding: 0px 16px 0px 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 448px;
+  height: 56px;
+  position: relative;
+}
+.syllabus2 {
+  color: rgba(83, 70, 100, 0.66);
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  position: relative;
+}
+.vector2 {
+  flex-shrink: 0;
+  width: 14px;
+  height: 8px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 14/8;
+}
+.frame-17 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.subjects {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.frame-45 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.current-location {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.mobile-number {
+  color: #534664;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.frame-16 {
+  background: #534664;
+  border-radius: 6px 6px 16px 16px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  padding: 17px 52px 17px 52px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 64px;
+  position: relative;
+}
+.send {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Poppins-Medium", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  position: relative;
+}
+.rectangle-10 {
+  background: linear-gradient(
+      267.62deg,
+      rgba(249, 251, 254, 0) 0%,
+      rgba(249, 251, 254, 1) 100%
+    ),
+    linear-gradient(
+      192.06deg,
+      rgba(249, 251, 254, 0) 0%,
+      rgba(249, 251, 254, 1) 100%
+    );
+  border-radius: 56px;
+  border-width: 12px;
+  border-style: solid;
+  border-image: transparent;
+  border-image-slice: 1;
+  width: 726px;
+  height: 490px;
+  position: absolute;
+  left: 1056px;
+  top: 60px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+  object-fit: cover;
+  aspect-ratio: 726/490;
+}
+.union {
+  border-radius: 0px;
+  width: 1260px;
+  height: 1127px;
+  position: absolute;
+  left: 330px;
+  top: 60px;
+  overflow: visible;
+}
+.group-4 {
+  width: 360px;
+  height: 304px;
+  position: static;
+}
+.learn-with-h-7-ed-tech {
+  color: #b877ff;
+  text-align: left;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 1168px;
+  top: 104px;
+}
+.shape-the-future {
+  background: linear-gradient(
+    90.9deg,
+    rgba(184, 119, 255, 0.7) 0%,
+    rgba(68, 110, 235, 0.5) 47.294819355010986%,
+    rgba(146, 236, 221, 1) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: left;
+  position: absolute;
+  left: 1162px;
+  top: 147px;
+}
+.shape-the-future-span {
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 64px;
+  line-height: 90px;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+}
+.shape-the-future-span2 {
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 96px;
+  line-height: 90px;
+  font-weight: 700;
+}
+.list {
+  background: #1ffe97;
+  border-radius: 32px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.15);
+  border-width: 1px;
+  padding: 12px 32px 12px 32px;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  width: 272px;
+  height: 66px;
+  position: absolute;
+  left: 1250px;
+  top: 342px;
+  backdrop-filter: blur(20px);
+}
+.frame-14 {
+  padding: 0px 8px 0px 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 48px;
+  position: relative;
+}
+.home {
+  color: rgba(0, 0, 0, 0.9);
+  text-align: center;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.what-we-do {
+  padding: 2px 46px 2px 46px;
+  width: 108px;
+  height: 1197px;
+  position: absolute;
+  left: 406px;
+  top: 0px;
+}
+.frame-40 {
+  width: 16px;
+  height: 872px;
+  position: absolute;
+  left: 46px;
+  top: -88px;
+}
+.group-10 {
+  height: auto;
+  position: absolute;
+  left: 0px;
+  top: 841px;
+  overflow: visible;
+}
+.what-we-do2 {
+  color: rgba(83, 70, 100, 0.5);
+  text-align: center;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 24px;
+  line-height: 173%;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  position: absolute;
+  left: -46px;
+  top: 710px;
+  width: 108px;
+}

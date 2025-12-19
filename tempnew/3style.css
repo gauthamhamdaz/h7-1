@@ -1,0 +1,546 @@
+.frame-77,
+.frame-77 * {
+  box-sizing: border-box;
+}
+.frame-77 {
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: 2750px;
+  position: relative;
+}
+.frame-71 {
+  background: linear-gradient(to left, #534664, #534664);
+  padding: 60px 285px 150px 285px;
+  display: flex;
+  flex-direction: row;
+  gap: 150px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 1920px;
+  position: relative;
+}
+.frame-13 {
+  background: #f9f9fe;
+  border-radius: 32px;
+  border-width: 8px;
+  border-style: solid;
+  border-image: linear-gradient(
+    116.1deg,
+    rgba(211, 170, 255, 1) 0%,
+    rgba(146, 236, 221, 1) 100%
+  );
+  border-image-slice: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex: 1;
+  min-height: 485px;
+  position: relative;
+  backdrop-filter: blur(9px);
+}
+.learning-platform {
+  color: #fb50a2;
+  text-align: center;
+  font-family: "Poppins-SemiBold", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+.unsplash-l-lf-rmrt-9-ay {
+  border-radius: 8px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 160px;
+  position: relative;
+  object-fit: cover;
+}
+.al-is-shaping-how-the-world-works-h-7-edtech-app-creates-manages-and-tracks-educational-courses-and-training-programs-we-make-education-more-organized-efficient-and-accessible {
+  color: #333333;
+  text-align: center;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.frame-3 {
+  background: #f9f9fe;
+  border-radius: 32px;
+  border-width: 8px;
+  border-style: solid;
+  border-image: linear-gradient(
+    116.1deg,
+    rgba(211, 170, 255, 1) 0%,
+    rgba(146, 236, 221, 1) 100%
+  );
+  border-image-slice: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex: 1;
+  min-height: 485px;
+  position: relative;
+  backdrop-filter: blur(9px);
+}
+.online-education {
+  color: #fb50a2;
+  text-align: center;
+  font-family: "Poppins-SemiBold", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+.unsplash-y-r-9-jnl-7-uj-y {
+  border-radius: 8px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 160px;
+  position: relative;
+  object-fit: cover;
+}
+.h-7-enhances-the-quality-and-reach-of-online-education-worldwide-we-offer-lessons-through-live-video-sessions-digital-assignments-and-interactive-tools-h-7-offers-flexibility-personalized-learning-and-access-to-knowledge-for-worldwide-students {
+  color: #333333;
+  text-align: center;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.frame-9 {
+  background: #f9f9fe;
+  border-radius: 32px;
+  border-width: 8px;
+  border-style: solid;
+  border-image: linear-gradient(
+    116.1deg,
+    rgba(211, 170, 255, 1) 0%,
+    rgba(146, 236, 221, 1) 100%
+  );
+  border-image-slice: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex: 1;
+  min-height: 485px;
+  position: relative;
+  backdrop-filter: blur(9px);
+}
+.personal-tuitions {
+  color: #fb50a2;
+  text-align: center;
+  font-family: "Poppins-SemiBold", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+.unsplash-a-fi-uz-4-bg-3-ug {
+  border-radius: 8px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 160px;
+  position: relative;
+  object-fit: cover;
+}
+.h-7-delivers-personalized-1-1-mentoring-and-educational-support-connects-students-to-a-wide-range-of-tutors-globally-through-interactive-platforms-tailored-to-a-student-s-needs-and-priority {
+  color: #333333;
+  text-align: center;
+  font-family: "Montserrat-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+.frame-74 {
+  margin: -70px 0 0 0;
+  flex-shrink: 0;
+  width: 673px;
+  height: 355px;
+  position: relative;
+}
+.unsplash-y-45-ppac-e-8-ua {
+  background: linear-gradient(
+    180deg,
+    rgba(249, 251, 254, 0) 0%,
+    rgba(249, 251, 254, 0.2) 100%
+  );
+  border-radius: 12px 12px 0px 0px;
+  border-width: 10px;
+  border-style: solid;
+  border-image: linear-gradient(
+    180deg,
+    rgba(189, 193, 243, 1) 25%,
+    rgba(189, 193, 243, 0) 100%
+  );
+  border-image-slice: 1;
+  width: 400px;
+  height: 315px;
+  position: absolute;
+  left: 141px;
+  top: 0px;
+  object-fit: cover;
+}
+.group {
+  width: 13.52%;
+  height: auto;
+  position: absolute;
+  right: 86.48%;
+  left: 0%;
+  top: 216px;
+  overflow: visible;
+}
+.group2 {
+  width: 12.18%;
+  height: auto;
+  position: absolute;
+  right: 0%;
+  left: 87.82%;
+  top: 215.74px;
+  overflow: visible;
+  aspect-ratio: 82/100.03;
+}
+.frame-81 {
+  margin: -70px 0 0 0;
+  padding: 70px 0px 70px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 1240px;
+  position: relative;
+}
+.frame-24 {
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 35px 40px 50px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 600px;
+  min-height: 240px;
+  position: relative;
+  box-shadow: -1px 2px 12px -2px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.frame {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.one-on-one-sessions {
+  color: #534664;
+  text-align: center;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.personalized-attention-from-qualified-teachers-tailored-to-your-learning-style-and-pace {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-ExtraLight", sans-serif;
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: 200;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-72 {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-33 {
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 35px 40px 50px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 600px;
+  min-height: 240px;
+  position: relative;
+  box-shadow: -1px 2px 12px -2px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.frame2 {
+  flex-shrink: 0;
+  width: 40px;
+  height: 32px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 5/4;
+}
+.lms-integration {
+  color: #534664;
+  text-align: center;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.facilitating-online-course-delivery-and-management {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-ExtraLight", sans-serif;
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: 200;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-34 {
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 35px 40px 50px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 600px;
+  min-height: 240px;
+  position: relative;
+  box-shadow: -1px 2px 12px -2px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.frame3 {
+  flex-shrink: 0;
+  width: 40px;
+  height: 32px;
+  position: relative;
+  overflow: visible;
+}
+.virtual-classroom-solutions {
+  color: #534664;
+  text-align: center;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.providing-technology-for-interactive-and-remote-learning {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-ExtraLight", sans-serif;
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: 200;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-32 {
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 35px 40px 50px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 600px;
+  min-height: 240px;
+  position: relative;
+  box-shadow: -1px 2px 12px -2px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.frame4 {
+  flex-shrink: 0;
+  width: 42px;
+  height: 32px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 42/32;
+}
+.e-learning-content-development {
+  color: #534664;
+  text-align: center;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.creating-engaging-and-interactive-digital-learning-materials {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-ExtraLight", sans-serif;
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: 200;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-75 {
+  margin: -70px 0 0 0;
+  flex-shrink: 0;
+  width: 746px;
+  height: 500px;
+  position: relative;
+}
+.chat-gpt-image-sep-9-2025-01-30-00-pm-1 {
+  background: linear-gradient(
+    180deg,
+    rgba(249, 251, 254, 0.2) 0%,
+    rgba(249, 251, 254, 0) 100%
+  );
+  border-radius: 0px 0px 12px 12px;
+  border-width: 10px;
+  border-style: solid;
+  border-image: linear-gradient(
+    180deg,
+    rgba(131, 158, 247, 0) 0%,
+    rgba(189, 193, 243, 1) 100%
+  );
+  border-image-slice: 1;
+  width: 400px;
+  height: 309px;
+  position: absolute;
+  left: 176px;
+  top: 31px;
+  object-fit: cover;
+  aspect-ratio: 400/309;
+}
+.group3 {
+  width: 16.09%;
+  height: auto;
+  position: absolute;
+  right: 0%;
+  left: 83.91%;
+  top: 41px;
+  overflow: visible;
+}
+.group4 {
+  width: 16.89%;
+  height: auto;
+  position: absolute;
+  right: 83.11%;
+  left: 0%;
+  top: 41.07px;
+  overflow: visible;
+  aspect-ratio: 126/100.03;
+}
+.frame-76 {
+  margin: -70px 0 0 0;
+  flex-shrink: 0;
+  width: 1920px;
+  height: 540px;
+  position: relative;
+}
+.pattern-bg {
+  background: linear-gradient(to left, #534664, #534664);
+  width: 1920px;
+  height: 540px;
+  position: absolute;
+  left: 1920px;
+  top: 0px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+  object-fit: cover;
+}
+.frame-65 {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 1275px;
+  top: 202px;
+}
+.global-reach {
+  color: #081133;
+  text-align: center;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: relative;
+}
+.supporting-students-both-in-india-and-other-countries {
+  color: #081133;
+  text-align: left;
+  font-family: "Montserrat-Medium", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+.pngegg-1 {
+  width: 623px;
+  height: 511px;
+  position: absolute;
+  left: 350px;
+  top: 0px;
+  object-fit: cover;
+  aspect-ratio: 623/511;
+}

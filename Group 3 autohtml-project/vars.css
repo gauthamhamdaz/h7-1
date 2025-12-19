@@ -1,0 +1,17 @@
+/* Figma Styles of your File */
+:root {
+  /* Colors */
+  --gradient: linear-gradient(
+    91.17deg,
+    rgba(198, 241, 247, 1) 0%,
+    rgba(68, 110, 235, 1) 36.45833432674408%,
+    rgba(184, 119, 255, 1) 73.95833134651184%,
+    rgba(194, 233, 205, 1) 100%
+  );
+  --blue: #50c9f0;
+  --pink: #fb50a2;
+
+  /* Fonts */
+  /* Effects */
+}
+/* Figma Color Variables of your File */

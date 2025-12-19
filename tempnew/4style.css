@@ -1,0 +1,187 @@
+.faq,
+.faq * {
+  box-sizing: border-box;
+}
+.faq {
+  background: #ffffff;
+  padding: 120px 324px 0px 324px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-57 {
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 1272px;
+  position: relative;
+}
+.frequently-asked-questions {
+  color: #534664;
+  text-align: center;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 36px;
+  line-height: 24px;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-41 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.component-5 {
+  background: #ffffff;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  padding: 0px 16px 0px 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 1200px;
+  height: 72px;
+  position: relative;
+}
+.what-type-of-platform-is-h-7 {
+  color: #534664;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: relative;
+  width: 1176px;
+  height: 16px;
+}
+.frame-61 {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+.component-8 {
+  background: #ffffff;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  padding: 0px 16px 0px 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 1200px;
+  height: 72px;
+  position: relative;
+}
+.who-is-h-7-for {
+  color: #534664;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: relative;
+  width: 1176px;
+  height: 16px;
+}
+.frame-612 {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+.component-9 {
+  background: #ffffff;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  padding: 0px 16px 0px 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 1200px;
+  height: 72px;
+  position: relative;
+}
+.what-can-you-learn-through-h-7-ed-tech {
+  color: #534664;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: relative;
+  width: 1176px;
+  height: 16px;
+}
+.frame-613 {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
+.component-7 {
+  background: #ffffff;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 2px;
+  padding: 0px 16px 0px 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 1200px;
+  height: 72px;
+  position: relative;
+}
+.does-the-platform-include-parent-support {
+  color: #534664;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: relative;
+  width: 1176px;
+  height: 16px;
+}
+.frame-614 {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  position: relative;
+  overflow: visible;
+}
